@@ -15,7 +15,9 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
     _Security_ in case of vulnerabilities.
  -->
 
-## [Unreleased](https://github.com/o1-labs/o1js/compare/450943...HEAD)
+## [Unreleased](https://github.com/o1-labs/o1js/compare/186a93daf...HEAD)
+
+## [1.8.1](https://github.com/o1-labs/o1js/compare/1ad7333e9e...186a93daf) - 2026-12-08
 
 ### Added
 
